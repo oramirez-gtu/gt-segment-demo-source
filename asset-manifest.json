@@ -1,0 +1,19 @@
+{
+  "files": {
+    "main.css": "/gt-segment-demo-source/static/css/main.e6c13ad2.css",
+    "main.js": "/gt-segment-demo-source/static/js/main.57d80a2f.js",
+    "react-syntax-highlighter/refractor-import.js": "/gt-segment-demo-source/static/js/react-syntax-highlighter/refractor-import.be5804a4.chunk.js",
+    "static/js/787.aff05db8.chunk.js": "/gt-segment-demo-source/static/js/787.aff05db8.chunk.js",
+    "static/media/Debugger.png": "/gt-segment-demo-source/static/media/Debugger.f1d6a0d141c8dcdab2dd.png",
+    "static/media/SourceSettings.png": "/gt-segment-demo-source/static/media/SourceSettings.6593ddd90abae11abaa6.png",
+    "index.html": "/gt-segment-demo-source/index.html",
+    "main.e6c13ad2.css.map": "/gt-segment-demo-source/static/css/main.e6c13ad2.css.map",
+    "main.57d80a2f.js.map": "/gt-segment-demo-source/static/js/main.57d80a2f.js.map",
+    "refractor-import.be5804a4.chunk.js.map": "/gt-segment-demo-source/static/js/react-syntax-highlighter/refractor-import.be5804a4.chunk.js.map",
+    "787.aff05db8.chunk.js.map": "/gt-segment-demo-source/static/js/787.aff05db8.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.57d80a2f.js"
+  ]
+}
